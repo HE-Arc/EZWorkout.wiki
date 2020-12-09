@@ -4,5 +4,7 @@ spécifications : [https://docs.google.com/document/d/1WTrDdpUqFLtkcZAeIp6unhdM
 
 BDD : [https://1drv.ms/u/s!AqXsXBa3GUsCww5e-oGAbkiX9VLv](https://1drv.ms/u/s!AqXsXBa3GUsCww5e-oGAbkiX9VLv)
 
+team postman : https://app.getpostman.com/join-team?invite_code=2e1d81a068f69a2e53b212df80a99e4a&ws=606b7570-acdb-4876-bb66-f9e216d411ba
+
 utilisateur de test:
-he-arc/EZW..Ever!
+dev@jojoc4.ch/EZW..Ever!
