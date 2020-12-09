@@ -1,6 +1,6 @@
 # GitHub actions
 deux actions sont configurées,
-* La première consiste à effectué un test automatisé de qualité du code SonarQube.
+* La première consiste à effectuer un test automatisé de qualité du code SonarQube.
 * la deuxième exécute les tests Laravel puis s’ils sont ok, le conteneur docker est créé.
 # Création du conteneur docker
 pour créer le conteneur, on exécute les instructions présentes dans le `DockerFile`, principalement :
@@ -9,7 +9,7 @@ pour créer le conteneur, on exécute les instructions présentes dans le `Docke
 3. Installation de Composer
 4. Définition du port exposé sur le web
 5. Préparation du fichier .env
-6. Installation des librairies par composer
+6. Installation des librairies par Composer
 7. Installation des librairies par NPM
 8. Compilation des CSS et JS par NPM
 9. Définition de la commande lancée au démarrage du conteneur
@@ -18,14 +18,14 @@ On envoie ensuite cette image sur notre registry docker privée.
 # Déploiement du conteneur
 Le déploiement est fait sur une machine virtuelle qui exécute docker, on lance le conteneur avec la commande décrite dans le readme.
 On définit les variables d'environnement afin d'écraser celles présentes dans notre fichier `.env` par défaut.
-Au démarrage du conteneur, le fichier run.sh est exécuté. Il est responsable d'effectué les tâches de déploiement qui ne peuvent être exécutées qu'une fois dans l'environnement de production. Il s'agit de :
+Au démarrage du conteneur, le fichier run.sh est exécuté. Il est responsable d'effectuer les tâches de déploiement qui ne peuvent être exécutées qu'une fois dans l'environnement de production. Il s'agit de :
 1. générer la clé de chiffrement aléatoire unique
 2. effectuer les migrations sur la base de donnée
 3. démarrer le serveur web
 # Accès depuis internet
 L'accès depuis internet est fait à l'aide d'un reverse proxy qui fait office de point d'entrée pour la plupart des services hébergés sur ce réseau.
 Il s'occupe également de fournir un certificat Let's encrypt pour rendre le site disponible en https.
-L'utilisation de la directive HSTS et le fait de faire un [preload](https://hstspreload.org/) dans les navigateurs permet de s'assurer que les utilisateurs utilisent soit directement https soit après le premier redirect http->https. 
+L'utilisation de la directive HSTS et le fait de faire un [preload](https://hstspreload.org/) dans les navigateurs permettent de s'assurer que les utilisateurs utilisent soit directement https soit après le premier redirect http->https. 
 # Autre
 La base de donnée se trouve dans un conteneur annexe.
 
