@@ -3,7 +3,7 @@ deux actions sont configurées,
 * La première consiste à effectué un test automatisé de qualité du code SonarQube.
 * la deuxième exécute les tests Laravel puis s’ils sont ok, le conteneur docker est créé.
 # Création du conteneur docker
-pour créer le conteneur, on exécute les instructions présente dans le DockerFile, principalement :
+pour créer le conteneur, on exécute les instructions présente dans le `DockerFile`, principalement :
 1. Installation des dépendances et extension PHP dans le conteneur de base php7.4
 2. Installation de NPM
 3. Installation de Composer
@@ -13,3 +13,12 @@ pour créer le conteneur, on exécute les instructions présente dans le DockerF
 7. Installation des librairies par NPM
 8. Compilation des CSS et JS par NPM
 9. Définition de la commande lancée au démarrage du conteneur
+On envoie ensuite cette image sur notre registry docker privée.
+# Déploiement du conteneur
+Le déploiement est fait sur une machine virtuelle qui exécute docker, on lance le conteneur avec la commande décrite dans le readme.
+On définit les variables d'environnement afin d'écraser celles présentes dans notre fichier `.env` par défaut.
+Au démarrage du conteneur, le fichier run.sh est exécuté. Il est responsable d'effectué les tâches de déploiement qui ne peuvent être exécutées qu'une fois dans l'environnement de production. Il s'agit de 👍 
+1. générer la clé de chiffrement aléatoire unique
+2. effectuer les migrations sur la base de donnée
+3. démarrer le serveur web
+# Autre
