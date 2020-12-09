@@ -13,6 +13,7 @@ pour créer le conteneur, on exécute les instructions présentes dans le `Docke
 7. Installation des librairies par NPM
 8. Compilation des CSS et JS par NPM
 9. Définition de la commande lancée au démarrage du conteneur
+
 On envoie ensuite cette image sur notre registry docker privée.
 # Déploiement du conteneur
 Le déploiement est fait sur une machine virtuelle qui exécute docker, on lance le conteneur avec la commande décrite dans le readme.
