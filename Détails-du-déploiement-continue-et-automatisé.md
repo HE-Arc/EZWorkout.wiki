@@ -22,12 +22,12 @@ Au démarrage du conteneur, le fichier run.sh est exécuté. Il est responsable 
 1. générer la clé de chiffrement aléatoire unique
 2. effectuer les migrations sur la base de donnée
 3. démarrer le serveur web
-# Autre
-La base de donnée se trouve dans un conteneur annexe.
 # Accès depuis internet
 L'accès depuis internet est fait à l'aide d'un reverse proxy qui fait office de point d'entrée pour la plupart des services hébergés sur ce réseau.
 Il s'occupe également de fournir un certificat Let's encrypt pour rendre le site disponible en https.
 L'utilisation de la directive HSTS et le fait de faire un [preload](https://hstspreload.org/) dans les navigateurs permet de s'assurer que les utilisateurs utilisent soit directement https soit après le premier redirect http->https. 
+# Autre
+La base de donnée se trouve dans un conteneur annexe.
 
 Afin d'avoir toujours la dernière version déployée, un conteneur de type [watchtower](https://hub.docker.com/r/containrrr/watchtower)
 vérifie toutes les 5 minutes si une nouvelle image est disponible, si c'est le cas il recrée le conteneur avec la nouvelle image.
