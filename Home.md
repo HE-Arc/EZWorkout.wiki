@@ -10,3 +10,9 @@ team postman : https://app.getpostman.com/join-team?invite_code=2e1d81a068f69a2e
 
 utilisateur de test:
 dev@jojoc4.ch/EZW..Ever!
+
+Librairies externe:
+* [Vue.js modal](https://github.com/euvl/vue-js-modal) licence MIT
+* [Vue Select](https://vue-select.org/) licence MIT
+* [Font Awesome](https://github.com/FortAwesome/vue-fontawesome) licence MIT
+* [Simple QrCode](https://github.com/SimpleSoftwareIO/simple-qrcode) license MIT
