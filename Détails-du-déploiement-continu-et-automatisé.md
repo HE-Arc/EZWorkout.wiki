@@ -31,3 +31,5 @@ La base de donnée se trouve dans un conteneur annexe.
 
 Afin d'avoir toujours la dernière version déployée, un conteneur de type [watchtower](https://hub.docker.com/r/containrrr/watchtower)
 vérifie toutes les 5 minutes si une nouvelle image est disponible, si c'est le cas il recrée le conteneur avec la nouvelle image.
+
+Les dépendances sont mise à jour automatiquement en cas de faille de sécurité à l'aide de Dependabot sur github.
