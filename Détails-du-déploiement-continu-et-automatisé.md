@@ -9,7 +9,7 @@ pour créer le conteneur, on exécute les instructions présentes dans le `Docke
 2. Installation de NPM
 3. Installation de Composer
 4. Définition du port exposé sur le web
-5. Préparation du fichier .env
+5. Préparation du fichier `.env`
 6. Installation des librairies par Composer
 7. Installation des librairies par NPM
 8. Compilation des CSS et JS par NPM
