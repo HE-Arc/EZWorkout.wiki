@@ -1,7 +1,8 @@
 # GitHub actions
-deux actions sont configurées,
+trois actions sont configurées,
 * La première consiste à effectuer un test automatisé de qualité du code SonarQube.
-* la deuxième exécute les tests Laravel puis s’ils sont ok, le conteneur docker est créé.
+* La deuxième exécute les tests Laravel.
+* La troisième va créer un conteneur Docker de notre application.
 # Création du conteneur docker
 pour créer le conteneur, on exécute les instructions présentes dans le `DockerFile`, principalement :
 1. Installation des dépendances et extension PHP dans le conteneur de base php7.4
